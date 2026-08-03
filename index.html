@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registro y autenticacion</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="page">
+
+    
+    <aside class="side">
+      <div class="side__mark" aria-hidden="true">
+        <span class="side__dot"></span>
+        <span class="side__dot"></span>
+        <span class="side__dot"></span>
+      </div>
+
+      <h1 class="side__title">Cuaderno</h1>
+      <p class="side__subtitle">Un registro simple, prolijo, tuyo.</p>
+
+      <ol class="side__checklist" id="checklist">
+        <li data-field="nombre">Nombre y apellido</li>
+        <li data-field="email">Email</li>
+        <li data-field="password">Contraseña</li>
+        <li data-field="confirmPassword">Confirmación</li>
+        <li data-field="fechaNacimiento">Fecha de nacimiento</li>
+        <li data-field="terminos">Términos y condiciones</li>
+      </ol>
+
+      <p class="side__foot">Cent 35 · Tecnicatura en Desarrollo de Software</p>
+    </aside>
+
+
+    <main class="main">
+
+      <nav class="tabs" role="tablist" aria-label="Selección de formulario">
+        <button class="tabs__btn is-active" id="tabLogin" role="tab" aria-selected="true" aria-controls="panelLogin">
+          Ingresar
+        </button>
+        <button class="tabs__btn" id="tabRegister" role="tab" aria-selected="false" aria-controls="panelRegister">
+          Crear cuenta
+        </button>
+      </nav>
+
+      <!-- ===================== LOGIN ===================== -->
+      <section class="panel" id="panelLogin" role="tabpanel" aria-labelledby="tabLogin">
+        <header class="panel__head">
+          <h2>Bienvenido de nuevo</h2>
+          <p>Ingresá con tu email y contraseña.</p>
+        </header>
+
+        <form id="loginForm" novalidate>
+          <div class="field">
+            <label for="loginEmail">Email</label>
+            <input type="text" id="loginEmail" name="email" autocomplete="username" />
+            <span class="field__error" id="err-loginEmail"></span>
+          </div>
+
+          <div class="field">
+            <label for="loginPassword">Contraseña</label>
+            <input type="password" id="loginPassword" name="password" autocomplete="current-password" />
+            <span class="field__error" id="err-loginPassword"></span>
+          </div>
+
+          <div class="field field--status" id="loginStatus" aria-live="polite"></div>
+
+          <button type="submit" class="btn" id="loginSubmit">
+            <span class="btn__label">Ingresar</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- ===================== REGISTRO ===================== -->
+      <section class="panel is-hidden" id="panelRegister" role="tabpanel" aria-labelledby="tabRegister">
+        <header class="panel__head">
+          <h2>Creá tu cuenta</h2>
+          <p>Completá tus datos. Todos los campos son obligatorios.</p>
+        </header>
+
+        <form id="registerForm" novalidate>
+          <div class="field">
+            <label for="regNombre">Nombre y apellido</label>
+            <input type="text" id="regNombre" name="nombre" autocomplete="name" />
+            <span class="field__error" id="err-regNombre"></span>
+          </div>
+
+          <div class="field">
+            <label for="regEmail">Email</label>
+            <input type="text" id="regEmail" name="email" autocomplete="email" />
+            <span class="field__error" id="err-regEmail"></span>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="regPassword">Contraseña</label>
+              <input type="password" id="regPassword" name="password" autocomplete="new-password" />
+              <span class="field__error" id="err-regPassword"></span>
+            </div>
+
+            <div class="field">
+              <label for="regConfirmPassword">Confirmar contraseña</label>
+              <input type="password" id="regConfirmPassword" name="confirmPassword" autocomplete="new-password" />
+              <span class="field__error" id="err-regConfirmPassword"></span>
+            </div>
+          </div>
+
+          <div class="strength" id="strength" aria-hidden="true">
+            <span class="strength__bar" data-bar></span>
+            <span class="strength__bar" data-bar></span>
+            <span class="strength__bar" data-bar></span>
+          </div>
+
+          <div class="field">
+            <label for="regFecha">Fecha de nacimiento</label>
+            <input type="date" id="regFecha" name="fechaNacimiento" />
+            <span class="field__error" id="err-regFecha"></span>
+          </div>
+
+          <div class="field field--checkbox">
+            <label class="checkbox">
+              <input type="checkbox" id="regTerminos" name="terminos" />
+              <span>Acepto los términos y condiciones</span>
+            </label>
+            <span class="field__error" id="err-regTerminos"></span>
+          </div>
+
+          <div class="field field--status" id="registerStatus" aria-live="polite"></div>
+
+          <button type="submit" class="btn" id="registerSubmit">
+            <span class="btn__label">Crear cuenta</span>
+          </button>
+        </form>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
