@@ -95,3 +95,4 @@ El archivo `app.js` está organizado en 4 responsabilidades bien separadas:
 -  Persistencia en `localStorage`, sin emails duplicados.
 -  `async/await` con mensaje de "Cargando..." en registro y login.
 -  Diseño con CSS Grid (layout general) y Flexbox (formularios y componentes).
+<img width="1515" height="2086" alt="inicio-dfd drawio" src="https://github.com/user-attachments/assets/34681cae-7830-4c1c-8456-b0d1cd8438db" />
