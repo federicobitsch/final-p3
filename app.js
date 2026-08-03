@@ -72,7 +72,7 @@ function validateAge(fechaNacimiento) {
 }
 
 function validateTerminos(checked) {
-  return checked ? "" : "Debés aceptar los términos y condiciones.";
+  return checked ? "" : "Debes aceptar los términos y condiciones.";
 }
 
 /**
